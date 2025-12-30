@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 040623ed209c8484ca33210ba241f9bc, type: 3}
+  m_Name: MiceSettings
+  m_EditorClassIdentifier: 
+  maxSpeed: 15
+  maxForce: 20
+  lineOfSight: -7.42
+  radius: 1.02
+  headingSmoothSteps: 5
+  coordinateSpace: 1
+  alignmentBehaviour:
+    enabled: 1
+    weight: 1
+    priority: 2
+    radius: 4
+  arriveBehaviour:
+    enabled: 0
+    weight: 1
+    priority: 5
+    decelerationRate: 1.5
+  avoidObstaclesBehaviour:
+    enabled: 1
+    weight: 20
+    priority: 10
+    rayCount: 10
+    rayLength: 20
+    obstacleMask:
+      serializedVersion: 2
+      m_Bits: 64
+    count: 52.5
+  cohesionBehaviour:
+    enabled: 1
+    weight: 0.55
+    priority: 4
+    radius: 9.8
+  evadeBehaviour:
+    enabled: 1
+    weight: 8.81
+    priority: 4
+    radius: 31.08
+  seekBehaviour:
+    enabled: 0
+    weight: 1
+    priority: 5
+  separationBehaviour:
+    enabled: 1
+    weight: 19.9
+    priority: 5
+    radius: 3
+  wanderBehaviour:
+    enabled: 1
+    weight: 5
+    priority: 0
+    wanderRadius: 1.27
+    wanderDistance: 1
+    wanderJitter: 0.77
+  forceDebugColor: {r: 0, g: 0, b: 1, a: 1}
+  velocityDebugColor: {r: 1, g: 0.6470588, b: 0, a: 1}

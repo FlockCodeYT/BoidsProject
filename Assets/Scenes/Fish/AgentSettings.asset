@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 040623ed209c8484ca33210ba241f9bc, type: 3}
+  m_Name: AgentSettings
+  m_EditorClassIdentifier: 
+  maxSpeed: 30
+  maxForce: 40
+  radius: 1.02
+  headingSmoothSteps: 5
+  alignmentBehaviour:
+    enabled: 1
+    weight: 1
+    priority: 2
+    radius: 4
+  avoidBehaviour:
+    enabled: 0
+    weight: 1
+    priority: 0
+  avoidObstaclesBehaviour:
+    enabled: 1
+    weight: 20
+    priority: 10
+    rayCount: 500
+    rayLength: 20
+    obstacleMask:
+      serializedVersion: 2
+      m_Bits: 64
+  cohesionBehaviour:
+    enabled: 1
+    weight: 0.55
+    priority: 4
+    radius: 9.8
+  seekBehaviour:
+    enabled: 0
+    weight: 1
+    priority: 5
+  separationBehaviour:
+    enabled: 1
+    weight: 19.9
+    priority: 5
+    radius: 3
+  arriveBehaviour:
+    enabled: 1
+    weight: 1
+    priority: 5
+    decelerationRate: 1.5
+  forceDebugColor: {r: 0, g: 0, b: 1, a: 1}
+  velocityDebugColor: {r: 1, g: 0.6470588, b: 0, a: 1}
